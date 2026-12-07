@@ -9,6 +9,9 @@ export const site = {
   // (ex.: '/calc-obra' para https://seuusuario.github.io/calc-obra/). Vazio para domínio raiz.
   base: process.env.SITE_BASE || '',
   email: 'contato@calculaobra.com.br',
+  // Token do Google Search Console (método "tag HTML"). Preencha com o valor que
+  // o Google informar em search.google.com/search-console → Verificar propriedade.
+  googleVerificacao: process.env.GOOGLE_VERIFICACAO || '',
   ufPadrao: 'SP',
   // Ano de referência exibido nos títulos das páginas de dados.
   ano: 2026

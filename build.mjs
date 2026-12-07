@@ -253,6 +253,13 @@ async function main() {
   // Assets
   await cp(path.join(raiz, 'assets'), path.join(dist, 'assets'), { recursive: true });
 
+  // Arquivos soltos na raiz (ex.: googleXXXX.html para verificação do Search Console)
+  const publico = path.join(raiz, 'public');
+  if (existsSync(publico)) {
+    await cp(publico, dist, { recursive: true });
+    console.log('Arquivos de public/ copiados para a raiz do site.');
+  }
+
   console.log(`Pronto: ${paginas.length} páginas em dist/`);
   if (ufs) console.log(`Dados SINAPI: ${Object.keys(ufs).length} estados, referência ${Object.values(ufs)[0].mes}`);
 }

@@ -1,0 +1,15 @@
+{
+  "name": "calc-obra",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site de calculadoras de obra e reforma com dados oficiais do IBGE/SINAPI.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dados": "node scripts/sinapi.mjs",
+    "build": "node build.mjs",
+    "tudo": "node scripts/sinapi.mjs && node build.mjs",
+    "servir": "node scripts/servir.mjs",
+    "teste": "node scripts/testar.mjs"
+  }
+}

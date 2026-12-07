@@ -23,7 +23,7 @@ export const site = {
 // amazonTag: preencha com a sua tag do Amazon Associados (ex.: 'calculaobra-20').
 // Sem a tag os links funcionam, mas não geram comissão.
 export const afiliados = {
-  amazonTag: '',
+  amazonTag: 'lulodbeast656-20',
   // Mercado Livre e Shopee exigem link gerado no painel do afiliado.
   // Use {termo} como marcação do produto; o link de busca abaixo serve só como fallback.
   mlModelo: 'https://lista.mercadolivre.com.br/{termo}',

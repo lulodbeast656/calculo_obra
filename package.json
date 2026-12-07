@@ -2,6 +2,7 @@
   "name": "calc-obra",
   "version": "1.0.0",
   "private": true,
+  "license": "UNLICENSED",
   "description": "Site de calculadoras de obra e reforma com dados oficiais do IBGE/SINAPI.",
   "type": "module",
   "engines": { "node": ">=20" },

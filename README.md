@@ -65,6 +65,12 @@ Edite `config.mjs`:
 
 O aviso de publicidade aparece no rodapé de todas as páginas e junto aos links de compra.
 
+## Licença
+
+Proprietária: todos os direitos reservados. Ninguém pode copiar, modificar, revender ou reutilizar o código, as fórmulas ou os textos sem autorização por escrito. Os detalhes estão em `LICENSE`.
+
+O repositório é público porque o GitHub Pages gratuito só publica repositórios públicos. Isso significa que o código fica visível, mas a licença torna qualquer reutilização ou revenda ilegal sem sua permissão.
+
 ## Fontes dos dados
 
 - Custo do m² por estado: IBGE, SINAPI, tabela 2296 do SIDRA (variáveis 48, 2119 e 2120).
